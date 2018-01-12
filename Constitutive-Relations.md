@@ -1,8 +1,6 @@
 # **Kinetics**
 ## First-order
-```tex
-\dot{w} = -\frac{1}{\tau}w
-```
+_\dot{w}=w/ \tau_
 ## First_order stretched
 
 ## Second-order
